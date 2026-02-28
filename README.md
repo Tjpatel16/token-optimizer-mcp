@@ -165,7 +165,7 @@ Because Claude, chatGPT, and most Agent frameworks don't know they have unlimite
 
 ## 🐛 Bug Reports & Feature Requests
 
-If you encounter a bug or unexpected behavior, please [open an issue](https://github.com/tj/token-optimizer-mcp/issues) to report it.
+If you encounter a bug or unexpected behavior, please [open an issue](https://github.com/Tjpatel16/token-optimizer-mcp/issues) to report it.
 
 Likewise, if you need a new feature or have an idea for an improvement, you can request it by opening a feature request on GitHub.
 
